@@ -1,0 +1,2 @@
+admin|admin123|Staff
+groomer1|groom123|Groomer

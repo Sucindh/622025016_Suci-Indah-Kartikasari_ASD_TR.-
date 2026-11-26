@@ -1,0 +1,13 @@
+6
+Area Penerimaan
+Meja Cuci Basah
+Ruang Pengeringan
+Stasiun Sisir & Bulu
+Perawatan Kuku & Telinga
+Area Penyerahan & Kasir
+0 5 0 0 7 0
+5 0 15 0 0 0
+0 15 0 12 0 0
+0 0 12 0 0 8
+7 0 0 0 0 10
+0 0 0 8 10 0

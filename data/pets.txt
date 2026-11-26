@@ -1,0 +1,6 @@
+101|Mochi|Kucing|Full Grooming|2|50|125000.00|2026-11-26
+102|Bruno|Anjing|Bath & Brush|1|35|85000.00|2026-11-26
+103|Luna|Kucing|Medicated Bath|2|45|135000.00|2026-11-26
+104|Rocky|Anjing|Full Grooming|1|50|125000.00|2026-11-26
+105|Nori|Kucing|Nail & Ear Care|1|20|55000.00|2026-11-26
+106|Milo|Anjing|Full Grooming|2|50|130000.00|2026-11-26
